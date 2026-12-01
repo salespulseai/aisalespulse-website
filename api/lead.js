@@ -13,6 +13,10 @@ export default async function handler(req, res) {
     const contact = (body.contact || '').toString().trim().slice(0, 200);
     const reps = (body.reps || '').toString().trim().slice(0, 50);
     const lang = (body.lang || '').toString().trim().slice(0, 8);
+    // How the visitor arrived (set by /first-touch.js). One line each, no line breaks.
+    const oneLine = (v) => (v || '').toString().replace(/[\r\n]+/g, ' ').trim().slice(0, 300);
+    const cameFrom = oneLine(body.cameFrom);
+    const firstPage = oneLine(body.firstPage);
 
     if (!name || !contact) {
       res.status(400).json({ error: 'missing_fields' });
@@ -34,7 +38,7 @@ export default async function handler(req, res) {
         to: ['eran@tradingunlimited.com'],
         reply_to: contact.includes('@') ? contact : undefined,
         subject: `New early-access request — ${name}`,
-        text: `Name: ${name}\nEmail / WhatsApp: ${contact}\nSales reps: ${reps || '-'}\nLanguage: ${lang || '-'}`,
+        text: `Name: ${name}\nEmail / WhatsApp: ${contact}\nSales reps: ${reps || '-'}\nLanguage: ${lang || '-'}\nCame from: ${cameFrom || 'direct or unknown'}\nFirst page on site: ${firstPage || '-'}`,
       }),
     });
 
