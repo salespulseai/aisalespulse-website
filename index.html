@@ -208,7 +208,7 @@ header{overflow-x:clip}
   .play{width:70px;height:70px;margin:-35px 0 0 -35px}.play svg{width:26px;height:26px}.vlen{top:calc(50% + 46px);font-size:13px}}
 @media(prefers-reduced-motion:reduce){.pw,.pw *{animation:none!important;transition:none!important}}
 </style>
-</head>
+<script src="/first-touch.js"></script></head>
 <body>
 <nav><div class="wrap">
  <div class="logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2-7 4 14 3-9 2 2h5"/></svg>Pulse</div>
@@ -320,13 +320,14 @@ document.addEventListener('DOMContentLoaded',function(){
  var f=document.getElementById('leadform');if(!f)return;
  f.addEventListener('submit',function(e){
   e.preventDefault();
-  var d={name:f.elements['name'].value,contact:f.elements['contact'].value,reps:f.elements['reps'].value,lang:document.documentElement.lang};
+  var d={name:f.elements['name'].value,contact:f.elements['contact'].value,reps:f.elements['reps'].value,lang:document.documentElement.lang,cameFrom:'',firstPage:''};
+  try{d.cameFrom=sessionStorage.getItem('pulse_came_from')||'';d.firstPage=sessionStorage.getItem('pulse_first_page')||'';}catch(x){}
   var b=f.querySelector('button');b.disabled=true;b.innerHTML='Sending&hellip;';
   var done=function(){f.style.display='none';document.getElementById('leadok').classList.add('show');};
   fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
    .then(function(r){if(!r.ok)throw 0;done();})
    .catch(function(){
-     var body=encodeURIComponent('Name: '+d.name+'\nContact: '+d.contact+'\nReps: '+d.reps);
+     var body=encodeURIComponent('Name: '+d.name+'\nContact: '+d.contact+'\nReps: '+d.reps+'\nCame from: '+(d.cameFrom||'direct')+'\nFirst page: '+(d.firstPage||'-'));
      window.location.href='mailto:support@aisalespulse.com?subject='+encodeURIComponent('Pulse early access request')+'&body='+body;
      done();
    });
