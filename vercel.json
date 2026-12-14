@@ -6,9 +6,26 @@
       "has": [{ "type": "host", "value": "www.aisalespulse.com" }],
       "destination": "https://aisalespulse.com/$1",
       "permanent": true
-    }
+    },
+    { "source": "/blog/manage-sales-on-whatsapp", "destination": "/blog/manage-sales-reps-on-whatsapp", "permanent": true },
+    { "source": "/pricing", "destination": "/#early-access", "permanent": false },
+    { "source": "/contact", "destination": "/#early-access", "permanent": false },
+    { "source": "/about", "destination": "/", "permanent": false },
+    { "source": "/demo", "destination": "/#shots", "permanent": false }
   ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'" }
+      ]
+    },
+    {
+      "source": "/(img|video)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }]
+    },
     {
       "source": "/",
       "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
@@ -18,7 +35,7 @@
       "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
     },
     {
-      "source": "/(privacy|terms|dpa|delete-account)",
+      "source": "/(privacy|terms|dpa|delete-account|security)",
       "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
     }
   ]

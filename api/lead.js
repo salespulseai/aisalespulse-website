@@ -9,6 +9,15 @@ export default async function handler(req, res) {
   }
   try {
     const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+
+    // Bot trap. The form has a "website" field that people never see (it is
+    // off-screen and out of the tab order). Only bots fill it in. Answer 200
+    // so the bot thinks it worked, but send nothing.
+    if ((body.website || '').toString().trim()) {
+      res.status(200).json({ ok: true });
+      return;
+    }
+
     const name = (body.name || '').toString().trim().slice(0, 200);
     const contact = (body.contact || '').toString().trim().slice(0, 200);
     const reps = (body.reps || '').toString().trim().slice(0, 50);
