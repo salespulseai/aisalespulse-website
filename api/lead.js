@@ -57,7 +57,8 @@ export default async function handler(req, res) {
       headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         from: 'Pulse Website <noreply@aisalespulse.com>',
-        to: ['eran@tradingunlimited.com'],
+        // Both inboxes until Eran says to drop the old one (2026-12-14).
+        to: ['eran@aisalespulse.com', 'eran@tradingunlimited.com'],
         reply_to: replyTo,
         subject: `${trap ? '[possible bot] ' : ''}New early-access request — ${name || '(no name given)'}`,
         text: `Name: ${name || '(no name given)'}\nEmail / WhatsApp: ${contact || '(no contact given)'}\nSales reps: ${reps || '-'}\nLanguage: ${lang || '-'}\nCame from: ${cameFrom || 'direct or unknown'}\nFirst page on site: ${firstPage || '-'}` +
