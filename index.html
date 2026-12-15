@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="AeOVRuvYhwWXKUEQbyngnOQfFvd9WsXE1kww02Nadgs" />
 <title>Pulse | CRM for Wholesale Distributors with WhatsApp &amp; AI</title>
-<meta name="description" content="Pulse is a CRM for wholesale distributors. It reads your WhatsApp, email, and billing data, remembers every promise, and tells each rep exactly who to contact next.">
+<meta name="description" content="Pulse is a CRM for wholesale distributors. It reads your WhatsApp, email and billing data and tells each rep who to contact next.">
 <link rel="canonical" href="https://aisalespulse.com/">
 <link rel="alternate" hreflang="en" href="https://aisalespulse.com/">
 <link rel="alternate" hreflang="es" href="https://aisalespulse.com/es">
@@ -14,16 +14,16 @@
 <meta property="og:type" content="website">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aisalespulse.com/#org","name":"AI Sales Pulse","legalName":"Sales Pulse AI, LLC","url":"https://aisalespulse.com/","logo":"https://aisalespulse.com/img/logo-square.png","description":"AI-powered WhatsApp and email CRM and sales assistant for distributors and wholesalers.","email":"support@aisalespulse.com","sameAs":["https://www.linkedin.com/company/aisalespulse"]},{"@type":"WebSite","@id":"https://aisalespulse.com/#website","url":"https://aisalespulse.com/","name":"AI Sales Pulse","publisher":{"@id":"https://aisalespulse.com/#org"},"inLanguage":"en"},{"@type":"SoftwareApplication","name":"Pulse","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","description":"Pulse is a WhatsApp and email CRM and AI sales assistant for distributors. It reads every conversation, remembers every promise, and tells each rep who to contact next.","url":"https://aisalespulse.com/","offers":{"@type":"Offer","price":"99.00","priceCurrency":"USD","description":"Early access: $99 per rep per month"},"publisher":{"@id":"https://aisalespulse.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"$99 per rep per month during early access, locked in for the first teams. List price is $129. Setup is normally $800, free for early teams."}},{"@type":"Question","name":"Which billing / ERP software do you connect to?","acceptedAnswer":{"@type":"Answer","text":"QuickBooks Online and Order Time today, and we build the connection to your billing system. No ERP? Start with an Excel or CSV import. It works fine."}},{"@type":"Question","name":"Is the AI extra?","acceptedAnswer":{"@type":"Answer","text":"No. The AI is in the $99. No add-ons, no surprise usage bills."}},{"@type":"Question","name":"Do you read my reps’ personal chats?","acceptedAnswer":{"@type":"Answer","text":"No. Mark any chat personal and Pulse never reads it. Not for alerts, not in search, not for the manager. Personal voice notes and photos are never even downloaded."}},{"@type":"Question","name":"What happens when a salesperson leaves?","acceptedAnswer":{"@type":"Answer","text":"Their book stays. Every chat, email, promise and order is saved in Pulse, not on their phone. Move their accounts to the next rep in one click, and the new rep can ask Pulse for a rundown on any customer on day one."}},{"@type":"Question","name":"How long does setup take?","acceptedAnswer":{"@type":"Answer","text":"About two minutes to connect WhatsApp Business and Outlook. Pulse reads your history overnight. By morning the digest is working."}},{"@type":"Question","name":"Does it work on phones?","acceptedAnswer":{"@type":"Answer","text":"Yes. iPhone and Android apps, built for reps on the road. The Android app is on Google Play."}},{"@type":"Question","name":"What languages?","acceptedAnswer":{"@type":"Answer","text":"English and Spanish. The app and the AI both."}}]}]}</script>
 <meta property="og:url" content="https://aisalespulse.com/">
-<meta property="og:title" content="Stop feeding your CRM. It feeds itself.">
+<meta property="og:title" content="Pulse tells every sales rep who to call, what to sell, and what to say.">
 <meta property="og:description" content="An AI sales assistant that reads your WhatsApp, email and orders, remembers every promise, and tells you who to contact next, message already written.">
 <meta property="og:site_name" content="AI Sales Pulse">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://aisalespulse.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Pulse, Stop feeding your CRM. It feeds itself.">
+<meta property="og:image:alt" content="Pulse tells every sales rep who to call, what to sell, and what to say.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Stop feeding your CRM. It feeds itself.">
+<meta name="twitter:title" content="Pulse tells every sales rep who to call, what to sell, and what to say.">
 <meta name="twitter:description" content="An AI sales assistant that reads your WhatsApp, email and orders, remembers every promise, and tells you who to contact next, message already written.">
 <meta name="twitter:image" content="https://aisalespulse.com/og.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -151,6 +151,7 @@ section{padding:84px 0}
 .form-row input:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(14,165,233,.15)}
 .leadok{display:none;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;border-radius:14px;padding:22px;font-weight:600;text-align:center}
 .leadok.show{display:block}
+.leadfail{display:none;background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:14px;padding:18px;font-weight:600;text-align:center;margin-top:12px}.leadfail.show{display:block}.leadfail a{color:inherit;text-decoration:underline}.leadfail a[href^="tel"]{white-space:nowrap}
 .finalcta{text-align:center;padding:90px 24px;background:linear-gradient(120deg,#0C1E4A,#1E40AF)}
 .finalcta h2{color:#fff}.finalcta p{color:rgba(255,255,255,.92);margin:14px auto 26px;max-width:520px}
 footer{background:#060F1C;color:#8598b0;padding:40px 24px;font-size:14px}
@@ -299,6 +300,7 @@ header{overflow-x:clip}
    <button class="btn btn-p" type="submit" style="width:100%;margin-top:4px">Get early access</button>
   </form>
   <div class="leadok" id="leadok">Got it, we&rsquo;ll reach out within 1 business day.</div>
+  <div class="leadfail" id="leadfail" role="alert">We couldn&rsquo;t send this from the page. Your email app should open with it filled in, so please press Send. If it didn&rsquo;t open, write to <a href="mailto:support@aisalespulse.com">support@aisalespulse.com</a> or call <a href="tel:+19548079824">+1 (954) 807-9824</a>.</div>
  </div>
 </div></section>
 <section id="faq" class="soft"><div class="wrap">
@@ -324,15 +326,20 @@ document.addEventListener('DOMContentLoaded',function(){
   e.preventDefault();
   var d={name:f.elements['name'].value,contact:f.elements['contact'].value,reps:f.elements['reps'].value,website:(f.elements['website']||{}).value||'',lang:document.documentElement.lang,cameFrom:'',firstPage:''};
   try{d.cameFrom=sessionStorage.getItem('pulse_came_from')||'';d.firstPage=sessionStorage.getItem('pulse_first_page')||'';}catch(x){}
-  if(d.website){f.style.display='none';document.getElementById('leadok').classList.add('show');return;}
-  var b=f.querySelector('button');b.disabled=true;b.innerHTML='Sending&hellip;';
+  if(!d.contact.trim()){f.elements['contact'].focus();return;}
+  var b=f.querySelector('button'),label=b.innerHTML,fail=document.getElementById('leadfail');
+  b.disabled=true;b.innerHTML=label==='Get early access'?'Sending&hellip;':'Enviando&hellip;';fail.classList.remove('show');
   var done=function(){f.style.display='none';document.getElementById('leadok').classList.add('show');};
-  fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
-   .then(function(r){if(!r.ok)throw 0;done();})
+  var ctl=window.AbortController?new AbortController():null,timer=ctl?setTimeout(function(){ctl.abort();},15000):0;
+  fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d),signal:ctl?ctl.signal:undefined})
+   .then(function(r){clearTimeout(timer);if(!r.ok)throw 0;done();})
    .catch(function(){
-     var body=encodeURIComponent('Name: '+d.name+'\nContact: '+d.contact+'\nReps: '+d.reps+'\nCame from: '+(d.cameFrom||'direct')+'\nFirst page: '+(d.firstPage||'-'));
-     window.location.href='mailto:support@aisalespulse.com?subject='+encodeURIComponent('Pulse early access request')+'&body='+body;
-     done();
+     clearTimeout(timer);
+     // Not sent from the page: keep the form filled in, say so plainly, and open a pre-filled email.
+     var body=encodeURIComponent('Name: '+d.name+'\nContact: '+d.contact+'\nReps: '+d.reps+'\nLanguage: '+d.lang+'\nCame from: '+(d.cameFrom||'direct')+'\nFirst page: '+(d.firstPage||'-'));
+     var subj=(d.website?'[possible bot] ':'')+'Pulse early access request';
+     b.disabled=false;b.innerHTML=label;fail.classList.add('show');
+     window.location.href='mailto:support@aisalespulse.com?subject='+encodeURIComponent(subj)+'&body='+body;
    });
  });
 });
