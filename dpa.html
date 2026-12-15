@@ -4,6 +4,8 @@
   <meta charset="UTF-8" /><link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Data Processing Addendum, AI Sales Pulse</title>
+<meta name="description" content="How Pulse processes your customers' personal data on your instructions: security, subprocessors, incident notice, return and deletion.">
+<link rel="canonical" href="https://aisalespulse.com/dpa">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -133,7 +135,7 @@
 <div class="header">
   <a href="https://aisalespulse.com" class="logo">PULSE</a>
   <h1>Data Processing Addendum</h1>
-  <p class="updated">Last Updated: September 24, 2026</p>
+  <p class="updated">Last Updated: December 14, 2026</p>
 </div>
 
 <div class="container">
@@ -266,7 +268,7 @@
   <ul>
     <li><strong>Encryption in transit:</strong> all traffic to the app and API uses HTTPS (TLS).</li>
     <li><strong>Credential protection:</strong> passwords are stored as bcrypt hashes; integration tokens (email, WhatsApp, accounting) are encrypted in the database.</li>
-    <li><strong>Access control:</strong> role-based permissions inside each company, optional two-factor sign-in (on by default for company owners and admins), session timeouts, and lockout after repeated failed logins.</li>
+    <li><strong>Access control:</strong> role-based permissions inside each company, two-factor sign-in (on by default for every new account), session timeouts, and lockout after repeated failed logins.</li>
     <li><strong>Tenant isolation:</strong> every business record is tied to a company, and every query is filtered by the signed-in user's company.</li>
     <li><strong>Least privilege:</strong> only personnel who need it can reach production systems.</li>
     <li><strong>Logging:</strong> security events (sign-ins, 2FA and password changes, session revocations) are written to an audit log.</li>

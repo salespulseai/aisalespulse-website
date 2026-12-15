@@ -1,0 +1,48 @@
+# Pulse
+
+> Pulse is a CRM for wholesale distributors. It reads a sales team's WhatsApp Business chats, Outlook email, orders and stock, and tells every sales rep who to call, what to sell, and what to say, with the message already written.
+
+Pulse is made by Sales Pulse AI, LLC (brand: AI Sales Pulse). It works in English and Spanish.
+
+## Who it is for
+
+Wholesale distributors and their sales teams: businesses where the next order matters more than the first lead. Reps who sell repeat orders to the same accounts over WhatsApp and email, usually from a phone.
+
+## Price
+
+- $99 per sales rep per month during early access, locked in for the first teams. List price is $129.
+- The AI is included in that price. No add-ons, no usage bills.
+- Setup is normally $800, free for early teams.
+
+## What it does
+
+- Smart Alerts and a morning digest tell each rep who needs attention today and what to say, with a draft already written.
+- Learns each customer's buying rhythm and flags who is due to reorder and who has gone quiet.
+- Tracks promises made in chats, emails and voice notes until they are closed.
+- Matches stock to what each customer buys: stock worth moving, open vendor rebates, promos that fit.
+- Transcribes business voice notes and reads photos (handwritten orders, price tags, competitor quotes).
+- Personal chats can be marked private; Pulse never reads them.
+- When a rep leaves, their book stays: every chat, email, promise and order stays in Pulse.
+- Managers see every rep's numbers and which follow-ups are slipping. Team chat is built in.
+- Phone apps for reps on the road; the Android app is on Google Play. Trade-show business card scanner.
+
+## Connects to
+
+WhatsApp Business, Microsoft Outlook, QuickBooks Online, Order Time, a custom connection to the customer's own billing or ERP system, and Excel or CSV import for teams with no ERP.
+
+## Key pages
+
+- [Home](https://aisalespulse.com/): what Pulse does, pricing, FAQ
+- [Inicio en español](https://aisalespulse.com/es): the same page in Spanish
+- [Early access and pricing](https://aisalespulse.com/#early-access): request a spot
+- [Security and your data](https://aisalespulse.com/security): where data lives and who can see it
+- [Privacy policy](https://aisalespulse.com/privacy): what is collected and the companies that help run Pulse
+- [Terms of service](https://aisalespulse.com/terms)
+- [Data processing agreement](https://aisalespulse.com/dpa)
+- [Blog](https://aisalespulse.com/blog): guides for distributors
+- [The best CRM for wholesale distributors](https://aisalespulse.com/blog/best-crm-for-wholesale-distributors): an honest comparison
+- [Android app on Google Play](https://play.google.com/store/apps/details?id=com.aisalespulse.app)
+
+## Contact
+
+support@aisalespulse.com · +1 (954) 807-9824

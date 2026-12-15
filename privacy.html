@@ -4,6 +4,8 @@
   <meta charset="UTF-8" /><link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy, AI Sales Pulse</title>
+<meta name="description" content="What Pulse collects, how it is used and protected, which companies help us run it, how long we keep it, and your rights. From Sales Pulse AI, LLC.">
+<link rel="canonical" href="https://aisalespulse.com/privacy">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -125,7 +127,7 @@
 <div class="header">
   <a href="https://aisalespulse.com" class="logo">PULSE</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last Updated: October 5, 2026</p>
+  <p class="updated">Last Updated: December 14, 2026</p>
 </div>
 
 <div class="container">
@@ -192,7 +194,6 @@
   <p>If you connect third-party services, we store:</p>
   <ul>
     <li>API keys or OAuth tokens for your ERP or accounting system (including QuickBooks Online via Intuit OAuth), email provider, and WhatsApp Business</li>
-    <li>Optionally, your own AI provider API key, if you choose to supply one instead of using the AI included with Pulse</li>
     <li>All credentials are <strong>encrypted at rest</strong> using AES symmetric encryption before storage</li>
     <li>Disconnecting an OAuth-based integration invalidates the stored tokens and ends our access</li>
   </ul>
@@ -242,7 +243,7 @@
       <tr>
         <td><strong>Anthropic (Claude AI)</strong></td>
         <td>AI sales assistant, insights, and drafts (included with Pulse)</td>
-        <td>Business data relevant to the request (customer records, conversation history, product catalog, sales metrics). AI is included with Pulse and runs on AI Sales Pulse's own Anthropic account, so no API key is required from you. Anthropic processes this data on our behalf to provide the AI features. Your business data is <strong>never sold</strong> and is <strong>never used to train AI models</strong>. You may optionally supply your own Anthropic API key, in which case requests run on your provider account instead.</td>
+        <td>Business data relevant to the request (customer records, conversation history, product catalog, sales metrics). AI is included with Pulse and runs on AI Sales Pulse's own Anthropic account, so no API key is required from you. Anthropic processes this data on our behalf to provide the AI features. Your business data is <strong>never sold</strong> and is <strong>never used to train AI models</strong>.</td>
       </tr>
       <tr>
         <td><strong>Microsoft Graph API</strong></td>
@@ -260,9 +261,9 @@
         <td>WhatsApp access token, contact metadata. Only activated when you configure WhatsApp Business integration.</td>
       </tr>
       <tr>
-        <td><strong>BGATE / ERP Systems</strong></td>
+        <td><strong>BGATE / Order Time / ERP Systems</strong></td>
         <td>Customer &amp; product data sync (opt-in)</td>
-        <td>API credentials, salesperson code. Syncs customer, product, and inventory data from your ERP (currently BGATE; other ERP connections are built on request). Only activated when you configure your ERP connection.</td>
+        <td>API credentials, salesperson code. Syncs customer, product, and inventory data from your ERP (currently BGATE and Order Time; other ERP connections are built on request). Only activated when you configure your ERP connection.</td>
       </tr>
       <tr>
         <td><strong>Intuit (QuickBooks Online)</strong></td>
@@ -288,6 +289,11 @@
         <td><strong>Railway</strong></td>
         <td>Application hosting</td>
         <td>All application data is hosted on Railway's infrastructure in the United States. Railway provides the PostgreSQL database and compute environment.</td>
+      </tr>
+      <tr>
+        <td><strong>Cloudflare</strong></td>
+        <td>Backup storage</td>
+        <td>Encrypted nightly backup copies of the application database, kept only so Pulse can be restored if our main hosting fails.</td>
       </tr>
       <tr>
         <td><strong>Vercel</strong></td>
@@ -325,7 +331,7 @@
 
   <h3>Authentication &amp; Access Control</h3>
   <ul>
-    <li><strong>Two-Factor Authentication (2FA):</strong> Optional email-based one-time codes with backup recovery codes (bcrypt-hashed).</li>
+    <li><strong>Two-Factor Authentication (2FA):</strong> Email-based one-time codes, on by default for every new account, with backup recovery codes (bcrypt-hashed).</li>
     <li><strong>Session Management:</strong> 60-minute inactivity timeout and an 8-hour absolute session limit; if you choose "Remember me" (and in the mobile apps), you stay signed in for up to 30 days. Sessions can be viewed and revoked from the Security settings page.</li>
     <li><strong>Brute Force Protection:</strong> Account lockout after 5 failed login attempts (15-minute cooldown). API rate limiting on all authentication endpoints.</li>
     <li><strong>Role-Based Access:</strong> Distinct role tiers (sales rep, admin, and CEO, the account creator's highest-privilege role) with strict permission boundaries. Sales reps see only the customers assigned to them.</li>
